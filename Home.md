@@ -3,6 +3,6 @@ Welcome to the Enigma Engine wiki! This is the official home for updated documen
 ## Table of Contents
 
 * [Creating Mods for Enigma Engine](/EnigmaEngine/EnigmaEngine/wiki/modding-home)
-* [Building Enigma Engine (for Feature Contributions only)](/EnigmaEngine/EnigmaEngine/wiki/building)
+* [Building Enigma Engine (for Feature Contributions only)](/EnigmaEngine/EnigmaEngine/wiki/building-enigma-engine)
 * [Build Troubleshooting](/EnigmaEngine/EnigmaEngine/wiki/build-troubleshoot)
 * [Development Guide](/EnigmaEngine/EnigmaEngine/wiki/development-tools)
