@@ -61,15 +61,16 @@ haxelib install actuate
 haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 haxelib git faxe https://github.com/uhrobots/faxe
 haxelib git hxvm-luajit https://github.com/nebulazorua/hxvm-luajit
-haxelib remove linc_luajit 
-haxelib git linc_luajit https://github.com/MasterEric/linc_luajit.git
 haxelib remove polymod
 haxelib git polymod https://github.com/MasterEric/polymod.git
+haxelib remove linc_luajit
+haxelib git linc_luajit https://github.com/EnigmaEngine/linc_luajit.git
 ```
 
 Then run these to install extension-webm, which is used for cutscenes:
 ```
-haxelib git extension-webm https://github.com/KadeDev/extension-webm
+haxelib remove extension-webm
+haxelib git extension-webm https://github.com/EnigmaEngine/extension-webm
 lime rebuild extension-webm <PLATFORM>
 ```
 Remember to replace `<PLATFORM>` with either `windows`, `mac`, or `linux` depending on what you use.
