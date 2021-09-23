@@ -61,6 +61,8 @@ Note that both `api_version` and `mod_version` should use valid [Semantic Versio
 
 ## Assets
 
+You can create complex and elaborate mods simply by adding the relevant assets to your mod folder. By adding song data files to the `data/songs` folder, the game will be able to detect and load them if you add the relevant data to the `weeks`
+
 ### Adding and Replacing
 
 Asset additions and replacements are simple; just place the assets in the relevant subfolder.
@@ -137,7 +139,7 @@ GHI
 ```
 * For `PLAINTEXT` text files, Polymod will throw a warning that merging is not supported.
 * For `XML` files, you need to add a child key called `merge` which specifies the key and value to match on. All other values will be replaced. [See here for more info](https://github.com/larsiusprime/polymod#_merge-folder).
-* For `JSON` files, create a single top-level array named `merge`. Each element is an object with two keys: A key `target` like `abc.d[3].e`, and a value to insert `payload`.
+* For `JSON` files, create a single top-level array named `merge`. Each element is an object with two keys: A key `target` like `abc.d[3].e`, and a value to insert `payload`. [See here for more info](https://github.com/larsiusprime/polymod#_merge-folder).
 
 ## Modpacks
 
@@ -152,3 +154,20 @@ ModCore will search for, and load, the mods with the IDs `foo`, `bar`, `abc`, an
 ## Scripts
 
 Coming soon...
+
+## Distributing Mods
+
+The ideal means of distributing a mod is by creating a mod folder and distributing it, so that users can download Enigma Engine and install the mod themselves (or, in the future, use a tool that helps them do that).
+
+However, if you are still set on distributing your mod as a standalone executable, here are the steps to follow for that:
+
+* Follow the guide at [Building Enigma Engine](https://github.com/EnigmaEngine/EnigmaEngine/wiki/building-enigma-engine) and clone the `stable` branch.
+* Develop your mod using the standard method with the mods folder, since that has better debugging.
+* Go to `Enigma.hx` and change the static variable `ENABLE_MODS` to false. This disables all of the behavior related to mods without having to perform messy code cleanup.
+* Install your mod data directly into the `assets` folder. Add any files you want to add, replace any files you want to replace, directly modify or append any files you want to change.
+  * Remember that main menu assets and song charts go into the `preload` directory.
+* If you want to remove the basic weeks, modify `data/freeplaySongList` to remove them from free play, and modify the week data file to remove those weeks from story mode.
+  * You can also delete any files in `music`, data files in `data/songs`, or asset files that you know are only used by those weeks.
+* Build, test, and distribute that.
+
+Although this method of creating mods is not the preferred method (ideally you can distribute mods in both formats for the purposes of forwards compatibility) it is still officially endorsed, and you may create issues and bug reports related to it.
