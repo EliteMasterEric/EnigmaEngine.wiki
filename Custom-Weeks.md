@@ -1,1 +1,1 @@
-test
+Support for custom weeks without modifying the code isn't done yet.
