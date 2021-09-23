@@ -49,10 +49,11 @@ Below are examples of all the credits actions:
       "This action will be performed at the second beat of the song."
       "wait simply does nothing for a beat."
       "If this action weren't here, the next action would be performed on the second beat instead of the third."
+    ],
     "action": "wait"
   },
   {
-    "_comment": "Add more text."
+    "_comment": "Add more text.",
     "action": "addText",
     "values": ["Foobar"]
   },
@@ -61,14 +62,14 @@ Below are examples of all the credits actions:
       "_comment": [
         "We are performing multiple actions this beat. Note the array these actions were put into to group them together.",
         "This action clears all credits text on screen. It takes no arguments."
-      ]
+      ],
       "action": "clearText"
     },
     {
       "_comment": [
         "setTextOffset sets the vertical offset of the text.",
         "It takes a single argument, the value to offset by.",
-        "The offset change lasts until you change it again.
+        "The offset change lasts until you change it again."
       ],
       "action": "setTextOffset",
       "value": -135
@@ -99,7 +100,7 @@ Below are examples of all the credits actions:
     "value": "daCrew"
   },
   {
-    "_comment": "Remember, if the credits are going by too fast, add wait actions. If they are going too slow, perform multiple actions in one beat. If they are moving off-beat with your intro song's tempo, remember to change the BPM."
+    "_comment": "Remember, if the credits are going by too fast, add wait actions. If they are going too slow, perform multiple actions in one beat. If they are moving off-beat with your intro song's tempo, remember to change the BPM.",
     "action": "wait"
   },
   [
