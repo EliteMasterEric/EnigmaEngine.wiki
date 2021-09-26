@@ -58,13 +58,15 @@ haxelib install firetongue
 haxelib install hxcpp-debug-server
 haxelib install hscript
 haxelib install actuate
-haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
-haxelib git faxe https://github.com/uhrobots/faxe
-haxelib git hxvm-luajit https://github.com/nebulazorua/hxvm-luajit
+haxelib remove faxe
+haxelib git faxe https://github.com/EnigmaEngine/faxe
 haxelib remove polymod
-haxelib git polymod https://github.com/MasterEric/polymod.git
+haxelib git polymod https://github.com/EnigmaEngine/polymod
+haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 haxelib remove linc_luajit
-haxelib git linc_luajit https://github.com/EnigmaEngine/linc_luajit.git
+haxelib git linc_luajit https://github.com/EnigmaEngine/linc_luajit
+haxelib git hxvm-luajit https://github.com/nebulazorua/hxvm-luajit
+haxelib git discord_rpc https://github.com/Aidan63/linc_discord-rpc
 ```
 
 Then run these to install extension-webm, which is used for cutscenes:
