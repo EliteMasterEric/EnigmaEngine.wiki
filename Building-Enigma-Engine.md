@@ -53,6 +53,7 @@ haxelib run lime setup
 
 Then run this to install the dependencies that Enigma Engine uses:
 ```
+haxelib install tjson
 haxelib install haxe-strings
 haxelib install firetongue
 haxelib install hxcpp-debug-server
