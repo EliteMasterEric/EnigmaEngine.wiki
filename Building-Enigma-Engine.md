@@ -14,6 +14,10 @@ Note that this guide is for developers who want to contribute changes to the Eni
 * Familiarity with the command line for your operating sytem (Powershell or CMD on Windows, the terminal on Mac/Linux).
 * [Visual Studio Code](https://code.visualstudio.com/), the preferred development environment for Enigma Engine. The repo includes several launch configurations and settings for VS Code that make development easier.
 
+## Pro Tip
+
+Make sure you go into your Windows Defender settings and [make an exclusion for any development folders](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26). Otherwise, Windows will scan all your binaries as you generate them, causing a massive performance hit.
+
 ## Dependencies
 
 You will need to install the following dependencies:
