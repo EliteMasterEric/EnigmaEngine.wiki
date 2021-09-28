@@ -5,7 +5,7 @@ Building Enigma Engine is easy, as long as you follow the guide carefully. If yo
 Note that this guide is for developers who want to contribute changes to the Enigma Engine itself.
 
 * If you just want to play the game, go to [the releases tab](https://github.com/MasterEric/Enigma-Engine/releases) instead.
-* If you want to make a basic mod, go to the [ModCore tutorial](https://github.com/MasterEric/Engima-Engine/wiki/modcore).
+* If you want to make a basic mod, go to the [ModCore tutorial](https://github.com/MasterEric/Engima-Engine/wiki/modding-guide).
 
 ## Prerequisites
 
